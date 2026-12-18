@@ -1,10 +1,10 @@
-# ccbot-deps
+# onnxruntime-xcframework
 
-Binary dependencies of [ccbot](https://github.com/phosae/ccbot) that had to be repackaged. Files are published as release assets.
+onnxruntime static xcframework archives, repackaged so that SwiftPM can extract them. Files are published as release assets.
 
 ## onnxruntime-macos-static-xcframework-1.28.2-clean.xcframework.zip
 
-A repackaged copy of the onnxruntime 1.28.2 static macOS xcframework, used by the `CCBotSpeechNative` Swift package.
+A repackaged copy of the onnxruntime 1.28.2 static macOS xcframework.
 
 - Source: <https://github.com/csukuangfj/onnxruntime-libs/releases/download/v1.28.2/onnxruntime-macos-static-xcframework-1.28.2.xcframework.zip>
 - Source sha256: `cb0b0bec912c77229517c463e28a3fac9674c521f9599919efff1ef2b42f3da0`
